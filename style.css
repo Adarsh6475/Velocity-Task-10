@@ -1,0 +1,44 @@
+ * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        padding: 10px;
+      }
+      .container-1,
+      .container-2 {
+        background-color: #efefef;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+
+    
+      /* Task 1: Make every first paragraph child of all divs red */
+     
+      div > p:first-child {
+        color: red;
+      }
+
+      /* Task 2: Hover effect using pseudo-class */
+     
+      .container-2 .box-1 {
+        background-color: red;
+        padding: 10px;
+        display: block;
+      }
+
+      .container-2 .box-2 {
+        background-color: green;
+        padding: 10px;
+        display: none;
+      }
+
+      /* When hovered over container-2 */
+      .container-2:hover .box-1 {
+        display: none;
+      }
+
+      .container-2:hover .box-2 {
+        display: block;
+      }
